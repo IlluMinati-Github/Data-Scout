@@ -1,0 +1,23 @@
+# /backend/requirements.txt
+
+# FastAPI web server
+fastapi
+uvicorn[standard]
+
+# Database
+sqlalchemy
+PyMySQL  # MySQL driver
+
+# Environment variable management
+python-dotenv
+
+# Pydantic for data validation
+pydantic
+
+# Web Scraping
+requests
+beautifulsoup4
+playwright
+
+# LLM Integration (for Gemini)
+google-generativeai

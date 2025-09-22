@@ -1,0 +1,21 @@
+# Node modules
+node_modules/
+.next/
+dist/
+.cache/
+.env
+.DS_Store
+*.log
+
+# LFS and build artifacts
+*.lock
+*.pyc
+__pycache__/
+*.sqlite3
+*.db
+*.pkl
+*.h5
+*.zip
+*.tar
+*.tar.gz
+*.egg-info/
